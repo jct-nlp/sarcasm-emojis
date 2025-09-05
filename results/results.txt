@@ -1,0 +1,55 @@
+BERT Results:
+Accuracy: 0.8047
+Precision: 0.7814
+Recall: 0.8417
+F1 Score: 0.8104
+
+Confusion Matrix:
+TN: 3100  FP:  934
+FN:  628  TP: 3338
+
+Analyzing false_positives: 934 total, showing 500
+
+Analyzing false_negatives: 628 total, showing 500
+
+Analyzing true_positives: 3338 total, showing 500
+
+Analyzing true_negatives: 3100 total, showing 500
+
+=== EMOJI-SPECIFIC PERFORMANCE ANALYSIS ===
+ Emoji   Accuracy Samples  FP Rate  FN Rate 
+--------------------------------------------------
+   😃      0.847     419     0.124    0.029  
+   🤔      0.687     371     0.167    0.146  
+   👏      0.814     430     0.119    0.067  
+   😐      0.814     403     0.144    0.042  
+   😜      0.768     422     0.118    0.114  
+   😂      0.734     372     0.094    0.172  
+   😳      0.804     403     0.117    0.079  
+   😉      0.763     410     0.134    0.102  
+   😑      0.851     390     0.095    0.054  
+   😡      0.852     425     0.104    0.045  
+   👍      0.820     384     0.102    0.078  
+   😒      0.832     392     0.102    0.066  
+   👌      0.849     418     0.098    0.053  
+   🙄      0.738     428     0.166    0.096  
+   😏      0.787     431     0.093    0.121  
+   😊      0.825     383     0.117    0.057  
+   ☺      0.837     398     0.098    0.065  
+   😁      0.804     367     0.114    0.082  
+   😄      0.798     371     0.137    0.065  
+   😔      0.864     383     0.091    0.044  
+
+📊 Best performing emojis (accuracy):
+  😔: 0.864 accuracy (383 samples)
+  😡: 0.852 accuracy (425 samples)
+  😑: 0.851 accuracy (390 samples)
+  👌: 0.849 accuracy (418 samples)
+  😃: 0.847 accuracy (419 samples)
+
+⚠️ Most problematic emojis (accuracy):
+  😜: 0.768 accuracy (422 samples)
+  😉: 0.763 accuracy (410 samples)
+  🙄: 0.738 accuracy (428 samples)
+  😂: 0.734 accuracy (372 samples)
+  🤔: 0.687 accuracy (371 samples)
